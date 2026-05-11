@@ -1,0 +1,80 @@
+{
+  "sync_timestamp": "2026-04-15T06:00:00Z",
+  "source_system": "SAP S/4HANA",
+  "store_id": "WMT-TX-0042",
+  "store_name": "Walmart Supercenter - Dallas, TX",
+  "products": [
+    {
+      "sku": "SKU040",
+      "name": "Organic Strawberries 1lb",
+      "category": "Produce",
+      "cost_price": 1.80,
+      "selling_price": 5.99,
+      "units_in_stock": 95,
+      "expiry_date": "2026-04-18"
+    },
+    {
+      "sku": "SKU041",
+      "name": "Almond Milk Unsweetened 1L",
+      "category": "Beverages",
+      "cost_price": 1.20,
+      "selling_price": 4.49,
+      "units_in_stock": 110,
+      "expiry_date": "2026-04-20"
+    },
+    {
+      "sku": "SKU042",
+      "name": "Free Range Eggs 12pk",
+      "category": "Dairy",
+      "cost_price": 2.50,
+      "selling_price": 6.99,
+      "units_in_stock": 75,
+      "expiry_date": "2026-04-22"
+    },
+    {
+      "sku": "SKU043",
+      "name": "Smoked Salmon 4oz",
+      "category": "Meat",
+      "cost_price": 4.00,
+      "selling_price": 9.99,
+      "units_in_stock": 40,
+      "expiry_date": "2026-04-17"
+    },
+    {
+      "sku": "SKU044",
+      "name": "Sourdough Pizza Dough",
+      "category": "Bakery",
+      "cost_price": 1.50,
+      "selling_price": 4.99,
+      "units_in_stock": 55,
+      "expiry_date": "2026-04-16"
+    },
+    {
+      "sku": "SKU045",
+      "name": "Coconut Yogurt Plain",
+      "category": "Dairy",
+      "cost_price": 1.80,
+      "selling_price": 5.49,
+      "units_in_stock": 60,
+      "expiry_date": "2026-04-19"
+    },
+    {
+      "sku": "SKU046",
+      "name": "Baby Kale Mix 4oz",
+      "category": "Produce",
+      "cost_price": 1.00,
+      "selling_price": 3.99,
+      "units_in_stock": 85,
+      "expiry_date": "2026-04-17"
+    },
+    {
+      "sku": "SKU047",
+      "name": "Grass Fed Ground Beef 1lb",
+      "category": "Meat",
+      "cost_price": 4.50,
+      "selling_price": 10.99,
+      "units_in_stock": 65,
+      "expiry_date": "2026-04-18"
+    }
+  ]
+}

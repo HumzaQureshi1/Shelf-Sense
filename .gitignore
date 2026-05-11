@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Database & generated files
+shelfsense.db
+flyers/
+product_images/
+logs/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
