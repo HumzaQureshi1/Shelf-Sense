@@ -1,6 +1,6 @@
 # ShelfSense
 
-An AI-powered inventory expiry management system that monitors perishable stock, calculates dynamic discounts based on sales velocity, generates marketing campaigns, and produces print-ready promotional flyers — built from scratch with no low-code platforms.
+An AI-powered inventory expiry management system that monitors perishable stock, calculates dynamic discounts based on sales velocity, generates marketing campaigns, and produces print-ready promotional flyers.
 
 ## What It Does
 
